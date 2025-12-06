@@ -1,1 +1,1 @@
-# Healthcare-Prediction-System-Machine-Learning-Model-to-Predict-Heart-Attack-Risk-Diabetes-Status
+# Healthcare-Prediction-System Using Machine Learning
